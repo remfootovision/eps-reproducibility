@@ -1,0 +1,8 @@
+# Reproduce the player tables and run the self-contained EPS predictor
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.2
+
+# For reproduce.ipynb (plots + notebook execution)
+matplotlib>=3.6
+jupyter>=1.0

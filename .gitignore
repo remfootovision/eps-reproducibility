@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Never publish model binaries or raw/private data by accident.
+# (The curated, de-identified CSVs under data/ ARE meant to be tracked.)
+*.pkl
+*.joblib
+*.pt
+*.pth
+/private/
+
+# Manuscript sources / archives are not part of the repro package
+*.zip
